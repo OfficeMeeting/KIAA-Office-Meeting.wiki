@@ -15,8 +15,8 @@ Siyue: [The KMOS Redshift One Spectroscopic Survey (KROSS): The Tully-Fisher Rel
 
 2016.09.26 Qi Shu  
  
-source codes list:
-MARCURY6: (http://www.arm.ac.uk/~jec/home.html)
-NBODY6++GPU: (https://github.com/nbodyx/Nbody6ppGPU)
+source codes list:  
+MARCURY6: (http://www.arm.ac.uk/~jec/home.html)  
+NBODY6++GPU: (https://github.com/nbodyx/Nbody6ppGPU)  
 
 ***
