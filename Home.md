@@ -20,3 +20,19 @@ MARCURY6: http://www.arm.ac.uk/~jec/home.html
 NBODY6++GPU: https://github.com/nbodyx/Nbody6ppGPU    
 
 ***
+
+***
+
+2016.09.27
+
+Xiaojia: The basic of micro-lensing
+
+***
+
+***
+
+2016.09.28
+
+Chengpeng: [Star formation associated with neutral hydrogen in the outskirts of early-type galaxies](http://arxiv.org/abs/1609.03179)
+
+***
