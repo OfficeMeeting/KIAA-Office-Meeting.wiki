@@ -1,14 +1,5 @@
 **Welcome to the KIAA-Office-Meeting wiki!**
 
-***
-\#This is a test
-
-2016.04.27
-
-Siyue: [The KMOS Redshift One Spectroscopic Survey (KROSS): The Tully-Fisher Relation at z ~ 1](http://arxiv.org/abs/1604.06103)
-
-
-***
 
 ***
 \# Nbody simulation packages examples: Mercury6 & NBODY6++GPU
@@ -21,13 +12,9 @@ NBODY6++GPU: https://github.com/nbodyx/Nbody6ppGPU
 
 ***
 
-***
-
 2016.09.27
 
 Xiaojia: The basic of micro-lensing
-
-***
 
 ***
 
