@@ -12,8 +12,8 @@ Chengpeng: [Star formation associated with neutral hydrogen in the outskirts of 
 Xiaojia: The basic of micro-lensing
 
 ***
-\# Nbody simulation packages examples: Mercury6 & NBODY6++GPU
-2016.09.26 Qi Shu  
+2016.09.26 Qi Shu 
+\# Nbody simulation packages examples: Mercury6 & NBODY6++GPU 
 source codes list:  
 MARCURY6: http://www.arm.ac.uk/~jec/home.html   
 NBODY6++GPU: https://github.com/nbodyx/Nbody6ppGPU    
