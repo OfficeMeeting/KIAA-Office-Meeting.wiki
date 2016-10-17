@@ -5,6 +5,11 @@
 Qiong Li: A sightseeing Tour of mm interferometry--[1]
 
 ***
+2016.10.12
+
+Man: Simple linear regression
+
+***
 2016.10.11
 
 Ziyan Xu: Giant planet core formation at outer protoplanetary disks by pebble accretion
