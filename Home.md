@@ -5,6 +5,13 @@
 Qiong Li: A sightseeing Tour of mm interferometry--[1]
 
 ***
+2016.10.11
+
+Ziyan Xu: Giant planet core formation at outer protoplanetary disks by pebble accretion
+
+Related paper: [Rapid growth of gas-giant cores by pebble accretion](https://arxiv.org/abs/1205.3030)
+
+***
 2016.09.28
 
 Chengpeng: [Star formation associated with neutral hydrogen in the outskirts of early-type galaxies](http://arxiv.org/abs/1609.03179)
