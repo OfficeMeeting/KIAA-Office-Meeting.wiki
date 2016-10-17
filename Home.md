@@ -19,7 +19,7 @@ Chengpeng: [Star formation associated with neutral hydrogen in the outskirts of 
 ***
 2016.09.27
 
-Xiaojia: The basic of micro-lensing
+Xiaojia: The basic of microlensing
 
 ***
 2016.09.26
