@@ -2,7 +2,7 @@
 ***
 2016.10.19
 
-Qi Shu: Nbody simulation packages examples: NBODY6++GPU 
+Qi Shu: a N-body simulation packages example: NBODY6++GPU 
 
 source codes:  
 NBODY6++GPU: https://github.com/nbodyx/Nbody6ppGPU   
@@ -37,7 +37,7 @@ Xiaojia: The basic of microlensing
 ***
 2016.09.26
 
-Qi Shu: Nbody simulation packages examples: Mercury6 
+Qi Shu: a N-body simulation packages examples: Mercury6 
 
 source codes:  
 MARCURY6: http://www.arm.ac.uk/~jec/home.html     
