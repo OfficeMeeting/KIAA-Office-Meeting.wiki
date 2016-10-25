@@ -1,5 +1,10 @@
 **Welcome to the KIAA-Office-Meeting wiki!**
 ***
+2016.10.24
+
+Chengpeng: [BPT diagram](https://prezi.com/0vf8gqzekdfk/copy-of-bpt-diagram-agn/) & [MaNGA survey](http://www.sdss.org/surveys/manga/)
+ 
+***
 2016.10.19
 
 Qi Shu: a N-body simulation packages example: NBODY6++GPU 
